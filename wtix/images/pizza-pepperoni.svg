@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Pizza Pepperoni">
+  <circle cx="50" cy="50" r="48" fill="#e6a85c"/>
+  <circle cx="50" cy="50" r="41" fill="#e7c873"/>
+  <g fill="#b8302a">
+    <circle cx="38" cy="34" r="7"/>
+    <circle cx="62" cy="36" r="7"/>
+    <circle cx="50" cy="52" r="7.5"/>
+    <circle cx="33" cy="58" r="6.5"/>
+    <circle cx="66" cy="62" r="6.5"/>
+    <circle cx="48" cy="72" r="6"/>
+  </g>
+  <g fill="#cf4b2e">
+    <circle cx="38" cy="34" r="3"/>
+    <circle cx="62" cy="36" r="3"/>
+    <circle cx="50" cy="52" r="3"/>
+  </g>
+</svg>

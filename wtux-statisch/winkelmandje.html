@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Winkelmandje van Pizzeria Sole Machina</title>
+  <meta name="description" content="Bekijk je winkelmandje, pas de aantallen aan en vul je afleveradres in om je bestelling te plaatsen.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="kop">
+    <div class="houder menu-balk">
+      <a class="logo" href="index.html">
+        <span>Sole Machina <small>Pizzeria · Napoletana</small></span>
+      </a>
+      <nav>
+        <ul class="menu-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a class="menu-mandje" href="winkelmandje.html">Winkelmandje <span class="menu-teller">3</span></a></li>
+          <li><a href="inloggen.html">Inloggen</a></li>
+          <li><a class="knop knop-klein" href="registreren.html">Registreren</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="pagina-kop">
+      <div class="houder">
+        <nav>
+          <ol class="kruimelpad">
+            <li><a href="index.html">Home</a></li>
+            <li>/ <a href="menu.html">Menu</a></li>
+            <li>/ Winkelmandje</li>
+          </ol>
+        </nav>
+        <h1>Je winkelmandje</h1>
+        <p class="intro">Controleer je bestelling, pas de aantallen aan en vul je afleveradres in.</p>
+      </div>
+    </div>
+
+    <section class="sectie">
+      <div class="houder">
+        <div class="twee-kolommen">
+          <div>
+            <article class="kaart">
+              <h2>Je bestelling</h2>
+              <ul class="regels">
+                <li class="regel">
+                  <img src="images/pizza-margherita.svg" alt="Pizza Margherita" width="56" height="56">
+                  <div>
+                    <strong>Margherita</strong><br>
+                    <span class="gedempt">30 cm</span>
+                  </div>
+                  <div class="aantal">
+                    <button type="button">−</button>
+                    <span>2</span>
+                    <button type="button">+</button>
+                  </div>
+                  <span class="prijs">€ 19,00</span>
+                </li>
+                <li class="regel">
+                  <img src="images/pizza-pepperoni.svg" alt="Pizza Diavola" width="56" height="56">
+                  <div>
+                    <strong>Diavola</strong><br>
+                    <span class="gedempt">30 cm</span>
+                  </div>
+                  <div class="aantal">
+                    <button type="button">−</button>
+                    <span>1</span>
+                    <button type="button">+</button>
+                  </div>
+                  <span class="prijs">€ 12,00</span>
+                </li>
+                <li class="regel">
+                  <img src="images/icon-leaf.svg" alt="Knoflookbrood" width="56" height="56">
+                  <div>
+                    <strong>Knoflookbrood</strong><br>
+                    <span class="gedempt">Bijgerecht</span>
+                  </div>
+                  <div class="aantal">
+                    <button type="button">−</button>
+                    <span>1</span>
+                    <button type="button">+</button>
+                  </div>
+                  <span class="prijs">€ 4,50</span>
+                </li>
+              </ul>
+              <p class="ruimte-boven geen-marge"><a href="menu.html">← Verder winkelen</a></p>
+            </article>
+
+            <form class="formulier ruimte-boven" action="#" method="post">
+              <fieldset>
+                <legend>Afleveradres</legend>
+                <p class="melding">Al een account? <a href="inloggen.html">Log in</a> om je opgeslagen adres te gebruiken.</p>
+                <div class="veld-rij">
+                  <div class="veld">
+                    <label for="voornaam">Voornaam</label>
+                    <input type="text" id="voornaam" name="voornaam" autocomplete="given-name" required>
+                  </div>
+                  <div class="veld">
+                    <label for="achternaam">Achternaam</label>
+                    <input type="text" id="achternaam" name="achternaam" autocomplete="family-name" required>
+                  </div>
+                </div>
+                <div class="veld-rij">
+                  <div class="veld">
+                    <label for="straat">Straat en huisnummer</label>
+                    <input type="text" id="straat" name="straat" autocomplete="address-line1" required>
+                  </div>
+                  <div class="veld">
+                    <label for="postcode">Postcode</label>
+                    <input type="text" id="postcode" name="postcode" autocomplete="postal-code" placeholder="6811 AB" required>
+                  </div>
+                </div>
+                <div class="veld-rij">
+                  <div class="veld">
+                    <label for="plaats">Plaats</label>
+                    <input type="text" id="plaats" name="plaats" autocomplete="address-level2" value="Arnhem" required>
+                  </div>
+                  <div class="veld">
+                    <label for="telefoon">Telefoonnummer</label>
+                    <input type="tel" id="telefoon" name="telefoon" autocomplete="tel" required>
+                  </div>
+                </div>
+              </fieldset>
+              <fieldset>
+                <legend>Bezorging</legend>
+                <div class="veld">
+                  <label for="moment">Bezorgmoment</label>
+                  <select id="moment" name="moment">
+                    <option value="asap">Zo snel mogelijk</option>
+                    <option value="18">Vanavond om 18:00</option>
+                    <option value="19">Vanavond om 19:00</option>
+                    <option value="20">Vanavond om 20:00</option>
+                  </select>
+                </div>
+                <div class="veld">
+                  <label for="opmerking">Opmerking voor de bezorger</label>
+                  <textarea id="opmerking" name="opmerking" rows="3" placeholder="Bijv. aanbellen bij de buren"></textarea>
+                </div>
+              </fieldset>
+            </form>
+          </div>
+
+          <aside>
+            <article class="kaart">
+              <h3>Overzicht</h3>
+              <ul class="overzicht">
+                <li><span>Subtotaal</span> <span class="prijs">€ 35,50</span></li>
+                <li><span>Bezorgkosten</span> <span class="prijs">€ 0,00</span></li>
+                <li><span>Btw (9%)</span> <span class="gedempt">€ 2,93</span></li>
+                <li class="totaal"><span>Totaal</span> <span>€ 35,50</span></li>
+              </ul>
+              <a class="knop knop-breed knop-groen ruimte-boven" href="mijn-bestellingen.html">Bestelling plaatsen</a>
+              <p class="gedempt midden ruimte-boven geen-marge">Je betaalt veilig bij de bezorger of online.</p>
+            </article>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="houder">
+      <div class="footer-grid">
+        <div>
+          <h2>Pizzeria Sole Machina</h2>
+          <p>Ambachtelijke Napolitaanse pizza's, vers uit de houtoven. We bezorgen met liefde en op tijd.</p>
+        </div>
+        <div>
+          <h2>Menu</h2>
+          <ul>
+            <li><a href="menu.html">Pizza's</a></li>
+            <li><a href="menu.html#bijgerechten">Bijgerechten</a></li>
+            <li><a href="menu.html#dranken">Dranken</a></li>
+            <li><a href="menu.html#desserts">Desserts</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li>Pizzastraat 12, 6811&nbsp;AB Arnhem</li>
+            <li><a href="tel:+31263030303">026 - 303 03 03</a></li>
+            <li><a href="mailto:ciao@solemachina.nl">ciao@solemachina.nl</a></li>
+            <li><a href="privacy.html">Privacyverklaring</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="houder">© 2026 Pizzeria Sole Machina</div>
+    </div>
+  </footer>
+</body>
+</html>

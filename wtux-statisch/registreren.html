@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registreren · Pizzeria Sole Machina</title>
+  <meta name="description" content="Maak een gratis account bij Pizzeria Sole Machina en sla je afleveradres op voor een snellere bestelling.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="sla-over" href="#main">Naar hoofdinhoud</a>
+
+  <header class="kop">
+    <div class="houder menu-balk">
+      <a class="logo" href="index.html">
+        <span>Sole Machina <small>Pizzeria · Napoletana</small></span>
+      </a>
+      <nav>
+        <ul class="menu-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a class="menu-mandje" href="winkelmandje.html">Winkelmandje <span class="menu-teller">3</span></a></li>
+          <li><a href="inloggen.html">Inloggen</a></li>
+          <li><a class="knop knop-klein" href="registreren.html">Registreren</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="pagina-kop">
+      <div class="houder">
+        <nav>
+          <ol class="kruimelpad">
+            <li><a href="index.html">Home</a></li>
+            <li>/ Registreren</li>
+          </ol>
+        </nav>
+        <h1>Maak een account</h1>
+        <p class="intro">Bewaar je gegevens en bestel de volgende keer in een paar klikken.</p>
+      </div>
+    </div>
+
+    <section class="sectie">
+      <div class="houder smal">
+        <form class="formulier" action="#" method="post">
+          <fieldset>
+            <legend>Je gegevens</legend>
+            <div class="veld-rij">
+              <div class="veld">
+                <label for="voornaam">Voornaam</label>
+                <input type="text" id="voornaam" name="voornaam" autocomplete="given-name" required>
+              </div>
+              <div class="veld">
+                <label for="achternaam">Achternaam</label>
+                <input type="text" id="achternaam" name="achternaam" autocomplete="family-name" required>
+              </div>
+            </div>
+            <div class="veld">
+              <label for="email">E-mailadres</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+            <div class="veld">
+              <label for="telefoon">Telefoonnummer</label>
+              <input type="tel" id="telefoon" name="telefoon" autocomplete="tel" required>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Afleveradres</legend>
+            <div class="veld-rij">
+              <div class="veld">
+                <label for="straat">Straat en huisnummer</label>
+                <input type="text" id="straat" name="straat" autocomplete="address-line1" required>
+              </div>
+              <div class="veld">
+                <label for="postcode">Postcode</label>
+                <input type="text" id="postcode" name="postcode" placeholder="6811 AB" autocomplete="postal-code" required>
+              </div>
+            </div>
+            <div class="veld">
+              <label for="plaats">Plaats</label>
+              <input type="text" id="plaats" name="plaats" autocomplete="address-level2" required>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Wachtwoord</legend>
+            <div class="veld">
+              <label for="wachtwoord">Wachtwoord</label>
+              <input type="password" id="wachtwoord" name="wachtwoord" autocomplete="new-password" required>
+              <p class="tip">Minimaal 8 tekens.</p>
+            </div>
+            <div class="veld">
+              <label for="wachtwoord2">Herhaal wachtwoord</label>
+              <input type="password" id="wachtwoord2" name="wachtwoord2" autocomplete="new-password" required>
+            </div>
+          </fieldset>
+
+          <div class="veld vinkje">
+            <input type="checkbox" id="akkoord" name="akkoord" required>
+            <label for="akkoord">Ik ga akkoord met de <a href="privacy.html">privacyverklaring</a>.</label>
+          </div>
+
+          <div class="formulier-knoppen">
+            <button class="knop" type="submit">Account aanmaken</button>
+            <span class="gedempt">Al een account? <a href="inloggen.html">Inloggen</a></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="houder">
+      <div class="footer-grid">
+        <div>
+          <h2>Pizzeria Sole Machina</h2>
+          <p>Ambachtelijke Napolitaanse pizza's, vers uit de houtoven. We bezorgen met liefde en op tijd.</p>
+        </div>
+        <div>
+          <h2>Menu</h2>
+          <ul>
+            <li><a href="menu.html">Pizza's</a></li>
+            <li><a href="menu.html#bijgerechten">Bijgerechten</a></li>
+            <li><a href="menu.html#dranken">Dranken</a></li>
+            <li><a href="menu.html#desserts">Desserts</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li>Pizzastraat 12, 6811&nbsp;AB Arnhem</li>
+            <li><a href="tel:+31263030303">026 - 303 03 03</a></li>
+            <li><a href="mailto:ciao@solemachina.nl">ciao@solemachina.nl</a></li>
+            <li><a href="privacy.html">Privacyverklaring</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="houder">© 2026 Pizzeria Sole Machina</div>
+    </div>
+  </footer>
+</body>
+</html>

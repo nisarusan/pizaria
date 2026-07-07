@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mijn bestellingen · Pizzeria Sole Machina</title>
+  <meta name="description" content="Bekijk de status van je huidige bestelling en je bestelgeschiedenis bij Pizzeria Sole Machina.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="sla-over" href="#main">Naar hoofdinhoud</a>
+
+  <header class="kop">
+    <div class="houder menu-balk">
+      <a class="logo" href="index.html">
+        <span>Sole Machina <small>Pizzeria · Napoletana</small></span>
+      </a>
+      <nav>
+        <ul class="menu-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a class="menu-mandje" href="winkelmandje.html">Winkelmandje <span class="menu-teller">3</span></a></li>
+          <li><a href="mijn-bestellingen.html">Mijn bestellingen</a></li>
+          <li><a href="profiel.html">Profiel</a></li>
+          <li class="menu-gebruiker"><span>Hoi, <strong>Sofia</strong></span> <a class="knop knop-rand knop-klein" href="index.html">Uitloggen</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="pagina-kop">
+      <div class="houder">
+        <nav>
+          <ol class="kruimelpad">
+            <li><a href="index.html">Home</a></li>
+            <li>/ Mijn bestellingen</li>
+          </ol>
+        </nav>
+        <h1>Mijn bestellingen</h1>
+        <p class="intro">Volg je huidige bestelling live en bekijk je eerdere bestellingen.</p>
+      </div>
+    </div>
+
+    <section class="sectie">
+      <div class="houder">
+
+        <h2>Huidige bestelling</h2>
+        <article class="kaart">
+          <div class="twee-kolommen">
+            <div>
+              <p class="geen-marge"><strong>Bestelling #1042</strong> · geplaatst om 18:12</p>
+              <p><span class="status status-oven">In de oven</span> Verwachte bezorging rond <strong>18:45</strong>.</p>
+              <ol class="stappen">
+                <li class="klaar">Ontvangen</li>
+                <li class="klaar">Bereiden</li>
+                <li class="huidig">In de oven</li>
+                <li>Onderweg</li>
+                <li>Bezorgd</li>
+              </ol>
+            </div>
+            <div>
+              <h3>Inhoud</h3>
+              <ul class="overzicht">
+                <li><span>2× Margherita</span> <span class="prijs">€ 19,00</span></li>
+                <li><span>1× Diavola</span> <span class="prijs">€ 12,00</span></li>
+                <li><span>1× Knoflookbrood</span> <span class="prijs">€ 4,50</span></li>
+                <li class="totaal"><span>Totaal</span> <span>€ 35,50</span></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <h2 class="ruimte-boven">Eerdere bestellingen</h2>
+        <div class="tabel-houder">
+          <table class="bestellingen">
+            <caption>Bestelgeschiedenis van Sofia Visser</caption>
+            <thead>
+              <tr>
+                <th scope="col">Bestelling</th>
+                <th scope="col">Datum</th>
+                <th scope="col">Items</th>
+                <th scope="col">Totaal</th>
+                <th scope="col">Status</th>
+                <th scope="col"></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#1042</td>
+                <td>22 jun 2026</td>
+                <td>4</td>
+                <td>€ 35,50</td>
+                <td><span class="status status-oven">In de oven</span></td>
+                <td><a href="#1042">Details</a></td>
+              </tr>
+              <tr>
+                <td>#0987</td>
+                <td>14 jun 2026</td>
+                <td>2</td>
+                <td>€ 21,00</td>
+                <td><span class="status status-bezorgd">Bezorgd</span></td>
+                <td><a href="#0987">Details</a></td>
+              </tr>
+              <tr>
+                <td>#0951</td>
+                <td>2 jun 2026</td>
+                <td>3</td>
+                <td>€ 28,50</td>
+                <td><span class="status status-bezorgd">Bezorgd</span></td>
+                <td><a href="#0951">Details</a></td>
+              </tr>
+              <tr>
+                <td>#0903</td>
+                <td>25 mei 2026</td>
+                <td>1</td>
+                <td>€ 12,50</td>
+                <td><span class="status status-bezorgd">Bezorgd</span></td>
+                <td><a href="#0903">Details</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="ruimte-boven"><a class="knop" href="menu.html">Opnieuw bestellen</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="houder">
+      <div class="footer-grid">
+        <div>
+          <h2>Pizzeria Sole Machina</h2>
+          <p>Ambachtelijke Napolitaanse pizza's, vers uit de houtoven. We bezorgen met liefde en op tijd.</p>
+        </div>
+        <div>
+          <h2>Menu</h2>
+          <ul>
+            <li><a href="menu.html">Pizza's</a></li>
+            <li><a href="menu.html#bijgerechten">Bijgerechten</a></li>
+            <li><a href="menu.html#dranken">Dranken</a></li>
+            <li><a href="menu.html#desserts">Desserts</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li>Pizzastraat 12, 6811&nbsp;AB Arnhem</li>
+            <li><a href="tel:+31263030303">026 - 303 03 03</a></li>
+            <li><a href="mailto:ciao@solemachina.nl">ciao@solemachina.nl</a></li>
+            <li><a href="privacy.html">Privacyverklaring</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="houder">© 2026 Pizzeria Sole Machina</div>
+    </div>
+  </footer>
+</body>
+</html>

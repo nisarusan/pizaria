@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bestellingen beheren · Personeelsportaal Sole Machina</title>
+  <meta name="description" content="Personeelsportaal van Pizzeria Sole Machina: overzicht van alle actieve bestellingen.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="sla-over" href="#main">Naar hoofdinhoud</a>
+
+  <header class="kop kop-personeel">
+    <div class="houder menu-balk">
+      <a class="logo" href="personeel-bestellingen.html">
+        <span>Sole Machina <small>Personeelsportaal</small></span>
+      </a>
+      <nav>
+        <ul class="menu-links">
+          <li><a href="personeel-bestellingen.html">Bestellingen</a></li>
+          <li class="menu-gebruiker"><span>Ingelogd: <strong>Marco (keuken)</strong></span> <a class="knop knop-rand knop-klein" href="inloggen.html">Uitloggen</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="pagina-kop">
+      <div class="houder">
+        <h1>Actieve bestellingen</h1>
+        <p class="intro">Alle openstaande bestellingen, gesorteerd op tijd. Klik op een bestelling om de status bij te werken.</p>
+      </div>
+    </div>
+
+    <section class="sectie">
+      <div class="houder">
+        <div class="raster raster-3">
+          <article class="kaart uitgelicht">
+            <p class="stat-getal">5</p>
+            <p class="gedempt">Nieuw</p>
+          </article>
+          <article class="kaart uitgelicht">
+            <p class="stat-getal">3</p>
+            <p class="gedempt">In bereiding</p>
+          </article>
+          <article class="kaart uitgelicht">
+            <p class="stat-getal">2</p>
+            <p class="gedempt">Onderweg</p>
+          </article>
+        </div>
+
+        <div class="tabel-houder ruimte-boven">
+          <table class="bestellingen">
+            <caption>Actieve bestellingen (22 juni 2026)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Nr.</th>
+                <th scope="col">Tijd</th>
+                <th scope="col">Klant</th>
+                <th scope="col">Adres</th>
+                <th scope="col">Items</th>
+                <th scope="col">Totaal</th>
+                <th scope="col">Status</th>
+                <th scope="col">Actie</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#1042</td>
+                <td>18:12</td>
+                <td>S. Visser</td>
+                <td>Rijnkade 24</td>
+                <td>4</td>
+                <td>€ 35,50</td>
+                <td><span class="status status-oven">In de oven</span></td>
+                <td><a class="knop knop-klein" href="personeel-besteldetail.html">Beheren</a></td>
+              </tr>
+              <tr>
+                <td>#1043</td>
+                <td>18:15</td>
+                <td>J. de Boer</td>
+                <td>Velperweg 8</td>
+                <td>2</td>
+                <td>€ 21,00</td>
+                <td><span class="status status-voorbereiding">In bereiding</span></td>
+                <td><a class="knop knop-klein" href="personeel-besteldetail.html">Beheren</a></td>
+              </tr>
+              <tr>
+                <td>#1044</td>
+                <td>18:18</td>
+                <td>A. Yıldız</td>
+                <td>Steenstraat 90</td>
+                <td>3</td>
+                <td>€ 31,50</td>
+                <td><span class="status status-nieuw">Nieuw</span></td>
+                <td><a class="knop knop-klein" href="personeel-besteldetail.html">Beheren</a></td>
+              </tr>
+              <tr>
+                <td>#1045</td>
+                <td>18:20</td>
+                <td>M. Jansen</td>
+                <td>Bakkerstraat 3</td>
+                <td>1</td>
+                <td>€ 12,50</td>
+                <td><span class="status status-nieuw">Nieuw</span></td>
+                <td><a class="knop knop-klein" href="personeel-besteldetail.html">Beheren</a></td>
+              </tr>
+              <tr>
+                <td>#1041</td>
+                <td>18:05</td>
+                <td>L. Smit</td>
+                <td>Apeldoornseweg 51</td>
+                <td>5</td>
+                <td>€ 48,00</td>
+                <td><span class="status status-onderweg">Onderweg</span></td>
+                <td><a class="knop knop-klein" href="personeel-besteldetail.html">Beheren</a></td>
+              </tr>
+              <tr>
+                <td>#1040</td>
+                <td>17:58</td>
+                <td>K. Bakker</td>
+                <td>Sonsbeeksingel 12</td>
+                <td>2</td>
+                <td>€ 18,00</td>
+                <td><span class="status status-onderweg">Onderweg</span></td>
+                <td><a class="knop knop-klein" href="personeel-besteldetail.html">Beheren</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="houder">
+      <div class="footer-grid">
+        <div>
+          <h2>Pizzeria Sole Machina</h2>
+          <p>Personeelsportaal. Vragen of storingen? Bel de manager op toestel 101.</p>
+        </div>
+        <div>
+          <h2>Snel naar</h2>
+          <ul>
+            <li><a href="personeel-bestellingen.html">Bestellingen</a></li>
+            <li><a href="inloggen.html">Uitloggen</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Locatie</h2>
+          <ul>
+            <li>Pizzastraat 12, 6811&nbsp;AB Arnhem</li>
+            <li><a href="tel:+31263030303">026 - 303 03 03</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="houder">© 2026 Pizzeria Sole Machina</div>
+    </div>
+  </footer>
+</body>
+</html>

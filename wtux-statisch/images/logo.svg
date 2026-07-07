@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Sole Machina">
+  <path d="M24 3 L41 38 Q24 46 7 38 Z" fill="#f3c969"/>
+  <path d="M7 38 Q24 46 41 38 L42 41 Q24 49.5 6 41 Z" fill="#e6a85c"/>
+  <circle cx="24" cy="19" r="3" fill="#c8372d"/>
+  <circle cx="17.5" cy="30" r="2.6" fill="#c8372d"/>
+  <circle cx="30.5" cy="30" r="2.6" fill="#c8372d"/>
+  <circle cx="24" cy="33.5" r="2.2" fill="#4a7c3a"/>
+  <circle cx="22" cy="25" r="1.6" fill="#4a7c3a"/>
+</svg>

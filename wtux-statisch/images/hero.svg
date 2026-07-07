@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Verse pizza Margherita">
+  <circle cx="160" cy="166" r="150" fill="#ffffff"/>
+  <circle cx="160" cy="160" r="138" fill="#e6a85c"/>
+  <circle cx="160" cy="160" r="122" fill="#edb877"/>
+  <circle cx="160" cy="160" r="112" fill="#cf4b2e"/>
+  <circle cx="160" cy="160" r="108" fill="#d6492f"/>
+  <g fill="#f7e3a1">
+    <circle cx="120" cy="118" r="20"/>
+    <circle cx="205" cy="120" r="17"/>
+    <circle cx="225" cy="180" r="19"/>
+    <circle cx="150" cy="205" r="21"/>
+    <circle cx="95" cy="178" r="16"/>
+    <circle cx="170" cy="150" r="15"/>
+  </g>
+  <g fill="#b8302a">
+    <circle cx="118" cy="160" r="11"/>
+    <circle cx="195" cy="160" r="11"/>
+    <circle cx="160" cy="110" r="10"/>
+    <circle cx="150" cy="215" r="10"/>
+    <circle cx="220" cy="125" r="9"/>
+  </g>
+  <g fill="#4a7c3a">
+    <path d="M150 140 q10 -14 22 -8 q-6 14 -22 8 Z"/>
+    <path d="M105 135 q9 -12 20 -7 q-5 13 -20 7 Z"/>
+    <path d="M195 200 q10 -13 21 -7 q-6 13 -21 7 Z"/>
+    <path d="M130 185 q9 -12 20 -7 q-6 13 -20 7 Z"/>
+  </g>
+</svg>

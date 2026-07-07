@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inloggen · Pizzeria Sole Machina</title>
+  <meta name="description" content="Log in op je klantaccount of op het personeelsportaal van Pizzeria Sole Machina.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="sla-over" href="#main">Naar hoofdinhoud</a>
+
+  <header class="kop">
+    <div class="houder menu-balk">
+      <a class="logo" href="index.html">
+        <span>Sole Machina <small>Pizzeria · Napoletana</small></span>
+      </a>
+      <nav>
+        <ul class="menu-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a class="menu-mandje" href="winkelmandje.html">Winkelmandje <span class="menu-teller">3</span></a></li>
+          <li><a href="inloggen.html">Inloggen</a></li>
+          <li><a class="knop knop-klein" href="registreren.html">Registreren</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="pagina-kop">
+      <div class="houder">
+        <nav>
+          <ol class="kruimelpad">
+            <li><a href="index.html">Home</a></li>
+            <li>/ Inloggen</li>
+          </ol>
+        </nav>
+        <h1>Inloggen</h1>
+        <p class="intro">Welkom terug! Log in om snel te bestellen of om bestellingen te beheren.</p>
+      </div>
+    </div>
+
+    <section class="sectie">
+      <div class="houder">
+        <div class="raster raster-2">
+          <form class="formulier" action="#" method="post">
+            <fieldset>
+              <legend>Klant</legend>
+              <div class="veld">
+                <label for="email">E-mailadres</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+              </div>
+              <div class="veld">
+                <label for="wachtwoord">Wachtwoord</label>
+                <input type="password" id="wachtwoord" name="wachtwoord" autocomplete="current-password" required>
+              </div>
+              <div class="veld vinkje">
+                <input type="checkbox" id="onthoud" name="onthoud">
+                <label for="onthoud">Onthoud mij op dit apparaat</label>
+              </div>
+            </fieldset>
+            <div class="formulier-knoppen">
+              <a class="knop" href="mijn-bestellingen.html">Inloggen</a>
+              <a href="#wachtwoord-vergeten">Wachtwoord vergeten?</a>
+            </div>
+            <p class="gedempt ruimte-boven geen-marge">Nog geen account? <a href="registreren.html">Registreer hier</a>.</p>
+          </form>
+
+          <form class="formulier" action="#" method="post">
+            <fieldset>
+              <legend>Personeel</legend>
+              <p class="gedempt">Alleen voor medewerkers van Sole Machina.</p>
+              <div class="veld">
+                <label for="personeelsnummer">Personeelsnummer</label>
+                <input type="text" id="personeelsnummer" name="personeelsnummer" required>
+              </div>
+              <div class="veld">
+                <label for="pin">Wachtwoord</label>
+                <input type="password" id="pin" name="pin" autocomplete="current-password" required>
+              </div>
+            </fieldset>
+            <div class="formulier-knoppen">
+              <a class="knop knop-groen" href="personeel-bestellingen.html">Inloggen op portaal</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="houder">
+      <div class="footer-grid">
+        <div>
+          <h2>Pizzeria Sole Machina</h2>
+          <p>Ambachtelijke Napolitaanse pizza's, vers uit de houtoven. We bezorgen met liefde en op tijd.</p>
+        </div>
+        <div>
+          <h2>Menu</h2>
+          <ul>
+            <li><a href="menu.html">Pizza's</a></li>
+            <li><a href="menu.html#bijgerechten">Bijgerechten</a></li>
+            <li><a href="menu.html#dranken">Dranken</a></li>
+            <li><a href="menu.html#desserts">Desserts</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li>Pizzastraat 12, 6811&nbsp;AB Arnhem</li>
+            <li><a href="tel:+31263030303">026 - 303 03 03</a></li>
+            <li><a href="mailto:ciao@solemachina.nl">ciao@solemachina.nl</a></li>
+            <li><a href="privacy.html">Privacyverklaring</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="houder">© 2026 Pizzeria Sole Machina</div>
+    </div>
+  </footer>
+</body>
+</html>

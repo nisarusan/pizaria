@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bestelling #1042 · Personeelsportaal Sole Machina</title>
+  <meta name="description" content="Detailoverzicht van bestelling #1042 en het bijwerken van de status in het personeelsportaal van Sole Machina.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="sla-over" href="#main">Naar hoofdinhoud</a>
+
+  <header class="kop kop-personeel">
+    <div class="houder menu-balk">
+      <a class="logo" href="personeel-bestellingen.html">
+        <span>Sole Machina <small>Personeelsportaal</small></span>
+      </a>
+      <nav>
+        <ul class="menu-links">
+          <li><a href="personeel-bestellingen.html">Bestellingen</a></li>
+          <li class="menu-gebruiker"><span>Ingelogd: <strong>Marco (keuken)</strong></span> <a class="knop knop-rand knop-klein" href="inloggen.html">Uitloggen</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="pagina-kop">
+      <div class="houder">
+        <nav>
+          <ol class="kruimelpad">
+            <li><a href="personeel-bestellingen.html">Bestellingen</a></li>
+            <li>/ #1042</li>
+          </ol>
+        </nav>
+        <h1>Bestelling #1042</h1>
+        <p class="intro">Geplaatst om 18:12 · <span class="status status-oven">In de oven</span></p>
+      </div>
+    </div>
+
+    <section class="sectie">
+      <div class="houder">
+        <div class="twee-kolommen">
+          <div>
+            <article class="kaart">
+              <h2>Bestelde items</h2>
+              <ul class="regels">
+                <li class="regel">
+                  <img src="images/pizza-margherita.svg" alt="Pizza Margherita" width="56" height="56">
+                  <div><strong>Margherita</strong><br><span class="gedempt">30 cm</span></div>
+                  <span>2×</span>
+                  <span class="prijs">€ 19,00</span>
+                </li>
+                <li class="regel">
+                  <img src="images/pizza-pepperoni.svg" alt="Pizza Diavola" width="56" height="56">
+                  <div><strong>Diavola</strong><br><span class="gedempt">30 cm</span></div>
+                  <span>1×</span>
+                  <span class="prijs">€ 12,00</span>
+                </li>
+                <li class="regel">
+                  <img src="images/icon-leaf.svg" alt="Knoflookbrood" width="56" height="56">
+                  <div><strong>Knoflookbrood</strong><br><span class="gedempt">Bijgerecht</span></div>
+                  <span>1×</span>
+                  <span class="prijs">€ 4,50</span>
+                </li>
+              </ul>
+              <ul class="overzicht ruimte-boven">
+                <li class="totaal"><span>Totaal</span> <span>€ 35,50</span></li>
+              </ul>
+            </article>
+
+            <article class="kaart ruimte-boven">
+              <h3>Klant- en bezorggegevens</h3>
+              <ul class="overzicht">
+                <li><span>Naam</span> <span>Sofia Visser</span></li>
+                <li><span>Telefoon</span> <span>06 12 34 56 78</span></li>
+                <li><span>Adres</span> <span>Rijnkade 24, 6811 HA Arnhem</span></li>
+                <li><span>Bezorgmoment</span> <span>Zo snel mogelijk</span></li>
+                <li><span>Opmerking</span> <span>Aanbellen bij de buren</span></li>
+              </ul>
+            </article>
+          </div>
+
+          <aside>
+            <form class="formulier" action="#" method="post">
+              <fieldset>
+                <legend>Status bijwerken</legend>
+                <div class="veld">
+                  <label for="status">Huidige status</label>
+                  <select id="status" name="status">
+                    <option value="new">Nieuw</option>
+                    <option value="prep">In bereiding</option>
+                    <option value="oven" selected>In de oven</option>
+                    <option value="road">Onderweg</option>
+                    <option value="done">Bezorgd</option>
+                    <option value="cancel">Geannuleerd</option>
+                  </select>
+                  <p class="tip">De klant ziet deze status direct terug bij "Mijn bestellingen".</p>
+                </div>
+                <div class="veld">
+                  <label for="bezorger">Toegewezen bezorger</label>
+                  <select id="bezorger" name="bezorger">
+                    <option value="">Nog niet toegewezen</option>
+                    <option value="luca">Luca</option>
+                    <option value="emma">Emma</option>
+                    <option value="ravi">Ravi</option>
+                  </select>
+                </div>
+                <div class="veld">
+                  <label for="notitie">Interne notitie</label>
+                  <textarea id="notitie" name="notitie" rows="3" placeholder="Bijv. extra goed doorbakken"></textarea>
+                </div>
+              </fieldset>
+              <div class="formulier-knoppen">
+                <button class="knop knop-groen" type="submit">Status opslaan</button>
+                <a href="personeel-bestellingen.html">Terug naar overzicht</a>
+              </div>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="houder">
+      <div class="footer-grid">
+        <div>
+          <h2>Pizzeria Sole Machina</h2>
+          <p>Personeelsportaal. Vragen of storingen? Bel de manager op toestel 101.</p>
+        </div>
+        <div>
+          <h2>Snel naar</h2>
+          <ul>
+            <li><a href="personeel-bestellingen.html">Bestellingen</a></li>
+            <li><a href="inloggen.html">Uitloggen</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Locatie</h2>
+          <ul>
+            <li>Pizzastraat 12, 6811&nbsp;AB Arnhem</li>
+            <li><a href="tel:+31263030303">026 - 303 03 03</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="houder">© 2026 Pizzeria Sole Machina</div>
+    </div>
+  </footer>
+</body>
+</html>
